@@ -1,0 +1,8 @@
+check50:
+		ckecks:
+				- run: python3 hello.py
+						stdout: hello, world
+								exit: 0
+			
+
+      
